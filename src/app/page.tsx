@@ -1,6 +1,6 @@
 import Clients from "@/components/sections/clients/clients";
 import Footer from "@/components/sections/footer/footer";
-import Products from "@/components/sections/products/products";
+import Services from "@/components/sections/services/services";
 import Welcome from "@/components/sections/welcome/welcome";
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
               Contacto por email
             </a>
             <a
-              href="https://wa.me/971564933456"
+              href="https://wa.me/1157653632"
               target="_blank"
               rel="noreferrer"
               className="w-full sm:w-auto rounded-full border border-white/35 px-6 py-3 font-semibold text-white hover:bg-white/10 transition-colors"
@@ -53,7 +53,7 @@ export default function Home() {
     <main className="w-full">
       <Welcome />
       <Clients />
-      <Products />
+      <Services />
       <Footer />
     </main>
   );
